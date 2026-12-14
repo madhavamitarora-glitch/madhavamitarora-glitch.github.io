@@ -1,10 +1,10 @@
-import{a as e,c as t,i as n,l as r,n as i,r as a,s as o,t as s}from"./drawings-YVitr_5n.js";var c=e=>String(e).replace(/[&<>"]/g,e=>({"&":`&amp;`,"<":`&lt;`,">":`&gt;`,'"':`&quot;`})[e]),l=e=>String(e).padStart(2,`0`),u=`https://madhavamitarora-glitch.github.io/`,d=t.email.join(`@`),f={rover:`assets/render-rover.webp`,tactile:`assets/render-tactile.webp`,engine:`assets/render-engine.webp`,ftc:`assets/render-ftc.webp`,frc:`assets/render-frc.webp`},p=(e,t,n=``)=>`<figure class="${n}"><img src="${e}" alt="${c(t)}" /></figure>`;function m(e){let t=f[e.id]?{src:f[e.id],alt:`3D model of the ${e.title}`}:e.cover?{src:e.cover,alt:e.coverAlt||e.title}:null,n=(e.images||[]).filter(n=>n.src!==t?.src&&n.src!==e.cover).slice(0,2);return!t&&!n.length?`<div class="pp__media pp__media--draw">${s(e.drawing,e.title)}</div>`:`<div class="pp__media${n.length?``:` pp__media--solo`}">
+import{a as e,c as t,i as n,l as r,n as i,r as a,t as o,u as s}from"./drawings-B6JoSyZt.js";var c=e=>String(e).replace(/[&<>"]/g,e=>({"&":`&amp;`,"<":`&lt;`,">":`&gt;`,'"':`&quot;`})[e]),l=e=>String(e).padStart(2,`0`),u=`https://madhavamitarora-glitch.github.io/`,d=r.email.join(`@`),f={rover:`assets/render-rover.webp`,tactile:`assets/render-tactile.webp`,engine:`assets/render-engine.webp`,ftc:`assets/render-ftc.webp`,frc:`assets/render-frc.webp`},p=(e,t,n=``)=>`<figure class="${n}"><img src="${e}" alt="${c(t)}" /></figure>`;function m(e){let t=f[e.id]?{src:f[e.id],alt:`3D model of the ${e.title}`}:e.cover?{src:e.cover,alt:e.coverAlt||e.title}:null,n=(e.images||[]).filter(n=>n.src!==t?.src&&n.src!==e.cover).slice(0,2);return!t&&!n.length?`<div class="pp__media pp__media--draw">${o(e.drawing,e.title)}</div>`:`<div class="pp__media${n.length?``:` pp__media--solo`}">
     ${t?p(t.src,t.alt,`pp__main${f[e.id]?` is-render`:``}`):``}
     ${n.length?`<div class="pp__side">${n.map(e=>`<figure>${`<img src="${e.src}" alt="${c(e.alt)}" />`}<figcaption>${c(e.caption)}</figcaption></figure>`).join(``)}</div>`:``}
   </div>`}function h(e){let t=e.story?.[0];return!t||!t.steps.some(e=>e.img)?``:`<div class="pp__story">
     <h3>${c(t.title)}</h3>
     <ol>${t.steps.map(e=>`<li>${e.img?`<img src="${e.img}" alt="${c(e.alt||e.title)}" />`:``}<p><strong>${c(e.tag)}: ${c(e.title)}</strong> ${c(e.text)}</p></li>`).join(``)}</ol>
-  </div>`}function g(e,t){let n=e.points.slice(0,e.story?4:6),r=(e.specs||[]).slice(0,4);return`
+  </div>`}function g(e,t){let n=e.story?430:640,r=0,i=e.points.slice(0,e.story?4:6).filter((e,t)=>(r+=e.length)<=n||t===0),a=(e.specs||[]).slice(0,4);return`
   <section class="page pp">
     <header class="pp__head">
       <span class="pp__num">${l(t)}</span>
@@ -26,40 +26,40 @@ import{a as e,c as t,i as n,l as r,n as i,r as a,s as o,t as s}from"./drawings-Y
     <div class="pp__cols">
       <div>
         <h3>${c(e.pointsTitle||`What I did`)}</h3>
-        <ul class="pp__points">${n.map(e=>`<li>${c(e)}</li>`).join(``)}</ul>
+        <ul class="pp__points">${i.map(e=>`<li>${c(e)}</li>`).join(``)}</ul>
       </div>
       <div>
-        ${r.length?`<h3>Key numbers</h3><dl class="pp__specs">${r.map(e=>`<div><dt>${c(e.k)}</dt><dd>${c(e.v)}${e.unit?` ${c(e.unit)}`:``}</dd></div>`).join(``)}</dl>`:``}
+        ${a.length?`<h3>Key numbers</h3><dl class="pp__specs">${a.map(e=>`<div><dt>${c(e.k)}</dt><dd>${c(e.v)}${e.unit?` ${c(e.unit)}`:``}</dd></div>`).join(``)}</dl>`:``}
         <h3>Tools</h3>
         <p class="pp__tags">${e.tags.map(c).join(`, `)}</p>
       </div>
     </div>
     ${h(e)}
-  </section>`}function _(){let r=n,i=e.map(e=>a[e]);return`
+  </section>`}function _(){let t=n,i=e.map(e=>a[e]);return`
   <section class="page cover">
     <header class="cover__head">
-      <span class="cover__part">${r.part}</span>
+      <span class="cover__part">${t.part}</span>
       <div>
         <h1>Madhav Arora</h1>
-        <p class="cover__role">${c(t.major)}, Purdue University. Graduating May 2029.</p>
+        <p class="cover__role">${c(r.major)}, Purdue University. Graduating May 2029.</p>
       </div>
     </header>
     <p class="cover__contact">
       <a href="mailto:${d}">${d}</a>
-      <a href="${t.linkedin}">linkedin.com/in/madhavarora-</a>
+      <a href="${r.linkedin}">linkedin.com/in/madhavarora-</a>
       <a href="${u}">madhavamitarora-glitch.github.io</a>
     </p>
     <p class="cover__seek">Looking for a Spring or Summer 2027 internship or co-op in robotics or mechatronics hardware.</p>
     <div class="cover__grid">
       <div>
         <h3>Description</h3>
-        <p>${c(r.description)}</p>
+        <p>${c(t.description)}</p>
         <h3>Features</h3>
-        <ul class="cover__features">${r.features.map(e=>`<li>${c(e)}</li>`).join(``)}</ul>
+        <ul class="cover__features">${t.features.map(e=>`<li>${c(e)}</li>`).join(``)}</ul>
       </div>
       <div>
         <h3>Key specifications</h3>
-        <table class="cover__specs"><tbody>${r.specs.map(([e,t,n])=>`<tr><th>${c(e)}</th><td>${c(t)}${n?`<small>${c(n)}</small>`:``}</td></tr>`).join(``)}</tbody></table>
+        <table class="cover__specs"><tbody>${t.specs.map(([e,t,n])=>`<tr><th>${c(e)}</th><td>${c(t)}${n?`<small>${c(n)}</small>`:``}</td></tr>`).join(``)}</tbody></table>
       </div>
     </div>
     <h3 class="cover__toc-title">In this portfolio</h3>
@@ -71,8 +71,8 @@ import{a as e,c as t,i as n,l as r,n as i,r as a,s as o,t as s}from"./drawings-Y
   <section class="page mb">
     <h2 class="pg-title">More builds</h2>
     <ul class="mb__list">
-      ${o.filter(t=>!e.includes(t.id)).map(e=>{let t=e.cover||e.images?.[0]?.src;return`<li>
-          <div class="mb__pic">${t?`<img src="${t}" alt="${c(e.coverAlt||e.title)}" />`:s(e.drawing,e.title)}</div>
+      ${t.filter(t=>!e.includes(t.id)).map(e=>{let t=e.cover||e.images?.[0]?.src;return`<li>
+          <div class="mb__pic">${t?`<img src="${t}" alt="${c(e.coverAlt||e.title)}" />`:o(e.drawing,e.title)}</div>
           <div>
             <h3>${c(e.title)}</h3>
             <p class="mb__meta">${c(e.org)}, ${c(e.year)}. ${c(e.role)}.</p>
@@ -86,7 +86,7 @@ import{a as e,c as t,i as n,l as r,n as i,r as a,s as o,t as s}from"./drawings-Y
   <section class="page sk">
     <h2 class="pg-title">Skills, with where I used them</h2>
     <div class="sk__grid">
-      ${r.map(e=>`<div><h3>${c(e.group)}</h3><ul>${e.rows.map(([e,t])=>`<li><strong>${c(e)}</strong><span>${t.map(e=>c(a[e].short)).join(`, `)}</span></li>`).join(``)}</ul></div>`).join(``)}
+      ${s.map(e=>`<div><h3>${c(e.group)}</h3><ul>${e.rows.map(([e,t])=>`<li><strong>${c(e)}</strong><span>${t.map(e=>c(a[e].short)).join(`, `)}</span></li>`).join(``)}</ul></div>`).join(``)}
     </div>
     <div class="sk__cols">
       <div>
